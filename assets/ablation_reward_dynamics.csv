@@ -1,0 +1,1025 @@
+training_step,method,reward
+0,skill-alpha,0.265625
+1,skill-alpha,0.109375
+2,skill-alpha,0.015625
+3,skill-alpha,0.109375
+4,skill-alpha,0.171875
+5,skill-alpha,0.140625
+6,skill-alpha,0.21875
+7,skill-alpha,0.15625
+8,skill-alpha,0.09375
+9,skill-alpha,0.21875
+10,skill-alpha,0.09375
+11,skill-alpha,0.25
+12,skill-alpha,0.015625
+13,skill-alpha,0.25
+14,skill-alpha,0.109375
+15,skill-alpha,0.1875
+16,skill-alpha,0.171875
+17,skill-alpha,0.125
+18,skill-alpha,0.125
+19,skill-alpha,0.203125
+20,skill-alpha,0.09375
+21,skill-alpha,0.171875
+22,skill-alpha,0.171875
+23,skill-alpha,0.203125
+24,skill-alpha,0.046875
+25,skill-alpha,0.078125
+26,skill-alpha,0.109375
+27,skill-alpha,0.171875
+28,skill-alpha,0.109375
+29,skill-alpha,0.25
+30,skill-alpha,0.046875
+31,skill-alpha,0.125
+32,skill-alpha,0.15625
+33,skill-alpha,0.03125
+34,skill-alpha,0.09375
+35,skill-alpha,0.140625
+36,skill-alpha,0.078125
+37,skill-alpha,0.1875
+38,skill-alpha,0.046875
+39,skill-alpha,0.09375
+40,skill-alpha,0.140625
+41,skill-alpha,0.21875
+42,skill-alpha,0.125
+43,skill-alpha,0.046875
+44,skill-alpha,0.0625
+45,skill-alpha,0.09375
+46,skill-alpha,0.109375
+47,skill-alpha,0.078125
+48,skill-alpha,0.1875
+49,skill-alpha,0.09375
+50,skill-alpha,0.125
+51,skill-alpha,0.03125
+52,skill-alpha,0.078125
+53,skill-alpha,0.21875
+54,skill-alpha,0.140625
+55,skill-alpha,0.0625
+56,skill-alpha,0.171875
+57,skill-alpha,0.09375
+58,skill-alpha,0.15625
+59,skill-alpha,0.296875
+60,skill-alpha,0.078125
+61,skill-alpha,0.125
+62,skill-alpha,0.109375
+63,skill-alpha,0.015625
+64,skill-alpha,0.125
+65,skill-alpha,0.03125
+66,skill-alpha,0.046875
+67,skill-alpha,0.078125
+68,skill-alpha,0.140625
+69,skill-alpha,0.171875
+70,skill-alpha,0.1875
+71,skill-alpha,0.203125
+72,skill-alpha,0.125
+73,skill-alpha,0.0625
+74,skill-alpha,0.171875
+75,skill-alpha,0.0625
+76,skill-alpha,0.171875
+77,skill-alpha,0.140625
+78,skill-alpha,0.21875
+79,skill-alpha,0.140625
+80,skill-alpha,0.25
+81,skill-alpha,0.1875
+82,skill-alpha,0.21875
+83,skill-alpha,0.125
+84,skill-alpha,0.09375
+85,skill-alpha,0.171875
+86,skill-alpha,0.15625
+87,skill-alpha,0.125
+88,skill-alpha,0.125
+89,skill-alpha,0.09375
+90,skill-alpha,0.265625
+91,skill-alpha,0.265625
+92,skill-alpha,0.140625
+93,skill-alpha,0.1875
+94,skill-alpha,0.203125
+95,skill-alpha,0.09375
+96,skill-alpha,0.125
+97,skill-alpha,0.171875
+98,skill-alpha,0.046875
+99,skill-alpha,0.203125
+100,skill-alpha,0.15625
+101,skill-alpha,0.09375
+102,skill-alpha,0.140625
+103,skill-alpha,0.15625
+104,skill-alpha,0.21875
+105,skill-alpha,0.09375
+106,skill-alpha,0.078125
+107,skill-alpha,0.078125
+108,skill-alpha,0.140625
+109,skill-alpha,0.171875
+110,skill-alpha,0.125
+111,skill-alpha,0.125
+112,skill-alpha,0.3125
+113,skill-alpha,0.03125
+114,skill-alpha,0.03125
+115,skill-alpha,0.078125
+116,skill-alpha,0.125
+117,skill-alpha,0.125
+118,skill-alpha,0.1875
+119,skill-alpha,0.1875
+120,skill-alpha,0.265625
+121,skill-alpha,0.125
+122,skill-alpha,0.109375
+123,skill-alpha,0.15625
+124,skill-alpha,0.09375
+125,skill-alpha,0.171875
+126,skill-alpha,0.140625
+127,skill-alpha,0.140625
+128,skill-alpha,0.078125
+129,skill-alpha,0.09375
+130,skill-alpha,0.25
+131,skill-alpha,0.1875
+132,skill-alpha,0.15625
+133,skill-alpha,0.15625
+134,skill-alpha,0.0625
+135,skill-alpha,0.15625
+136,skill-alpha,0.125
+137,skill-alpha,0.265625
+138,skill-alpha,0.234375
+139,skill-alpha,0.203125
+140,skill-alpha,0.21875
+141,skill-alpha,0.171875
+142,skill-alpha,0.296875
+143,skill-alpha,0.140625
+144,skill-alpha,0.171875
+145,skill-alpha,0.3125
+146,skill-alpha,0.1875
+147,skill-alpha,0.109375
+148,skill-alpha,0.1875
+149,skill-alpha,0.109375
+150,skill-alpha,0.171875
+151,skill-alpha,0.0625
+152,skill-alpha,0.25
+153,skill-alpha,0.125
+154,skill-alpha,0.078125
+155,skill-alpha,0.203125
+156,skill-alpha,0.3125
+157,skill-alpha,0.09375
+158,skill-alpha,0.21875
+159,skill-alpha,0.1875
+160,skill-alpha,0.21875
+161,skill-alpha,0.140625
+162,skill-alpha,0.203125
+163,skill-alpha,0.21875
+164,skill-alpha,0.09375
+165,skill-alpha,0.34375
+166,skill-alpha,0.0625
+167,skill-alpha,0.09375
+168,skill-alpha,0.21875
+169,skill-alpha,0.09375
+170,skill-alpha,0.34375
+171,skill-alpha,0.234375
+172,skill-alpha,0.234375
+173,skill-alpha,0.109375
+174,skill-alpha,0.0625
+175,skill-alpha,0.140625
+176,skill-alpha,0.171875
+177,skill-alpha,0.171875
+178,skill-alpha,0.140625
+179,skill-alpha,0.21875
+180,skill-alpha,0.078125
+181,skill-alpha,0.109375
+182,skill-alpha,0.09375
+183,skill-alpha,0.140625
+184,skill-alpha,0.1875
+185,skill-alpha,0.234375
+186,skill-alpha,0.296875
+187,skill-alpha,0.15625
+188,skill-alpha,0.15625
+189,skill-alpha,0.21875
+190,skill-alpha,0.140625
+191,skill-alpha,0.125
+192,skill-alpha,0.328125
+193,skill-alpha,0.109375
+194,skill-alpha,0.296875
+195,skill-alpha,0.15625
+196,skill-alpha,0.078125
+197,skill-alpha,0.234375
+198,skill-alpha,0.140625
+199,skill-alpha,0.15625
+200,skill-alpha,0.140625
+201,skill-alpha,0.234375
+202,skill-alpha,0.296875
+203,skill-alpha,0.265625
+204,skill-alpha,0.21875
+205,skill-alpha,0.109375
+206,skill-alpha,0.28125
+207,skill-alpha,0.125
+208,skill-alpha,0.140625
+209,skill-alpha,0.15625
+210,skill-alpha,0.1875
+211,skill-alpha,0.15625
+212,skill-alpha,0.25
+213,skill-alpha,0.109375
+214,skill-alpha,0.125
+215,skill-alpha,0.1875
+216,skill-alpha,0.203125
+217,skill-alpha,0.1875
+218,skill-alpha,0.171875
+219,skill-alpha,0.21875
+220,skill-alpha,0.21875
+221,skill-alpha,0.0625
+222,skill-alpha,0.328125
+223,skill-alpha,0.171875
+224,skill-alpha,0.234375
+225,skill-alpha,0.140625
+226,skill-alpha,0.125
+227,skill-alpha,0.34375
+228,skill-alpha,0.140625
+229,skill-alpha,0.15625
+230,skill-alpha,0.109375
+231,skill-alpha,0.125
+232,skill-alpha,0.234375
+233,skill-alpha,0.234375
+234,skill-alpha,0.265625
+235,skill-alpha,0.03125
+236,skill-alpha,0.109375
+237,skill-alpha,0.234375
+238,skill-alpha,0.265625
+239,skill-alpha,0.203125
+240,skill-alpha,0.1875
+241,skill-alpha,0.1875
+242,skill-alpha,0.21875
+243,skill-alpha,0.1875
+244,skill-alpha,0.359375
+245,skill-alpha,0.3125
+246,skill-alpha,0.1875
+247,skill-alpha,0.203125
+248,skill-alpha,0.28125
+249,skill-alpha,0.0625
+250,skill-alpha,0.125
+251,skill-alpha,0.140625
+252,skill-alpha,0.203125
+253,skill-alpha,0.234375
+254,skill-alpha,0.140625
+255,skill-alpha,0.125
+0,w/o rollback reward,0.018952
+1,w/o rollback reward,0.078125
+2,w/o rollback reward,0.03125
+3,w/o rollback reward,0.078518
+4,w/o rollback reward,0.031368
+5,w/o rollback reward,0.078125
+6,w/o rollback reward,0.018367
+7,w/o rollback reward,0.093383
+8,w/o rollback reward,0.140625
+9,w/o rollback reward,0.015625
+10,w/o rollback reward,0.127662
+11,w/o rollback reward,0.046875
+12,w/o rollback reward,0.014994
+13,w/o rollback reward,0.155933
+14,w/o rollback reward,0.033532
+15,w/o rollback reward,0.031654
+16,w/o rollback reward,0.125
+17,w/o rollback reward,0.122863
+18,w/o rollback reward,0.015625
+19,w/o rollback reward,0.126807
+20,w/o rollback reward,0.029487
+21,w/o rollback reward,0.032957
+22,w/o rollback reward,0.045366
+23,w/o rollback reward,0.14119
+24,w/o rollback reward,0.030934
+25,w/o rollback reward,0.078237
+26,w/o rollback reward,0.015625
+27,w/o rollback reward,0.015625
+28,w/o rollback reward,0.15395
+29,w/o rollback reward,0.094271
+30,w/o rollback reward,0.033611
+31,w/o rollback reward,0.09192
+32,w/o rollback reward,0.031076
+33,w/o rollback reward,0.107833
+34,w/o rollback reward,0.109375
+35,w/o rollback reward,0.109375
+36,w/o rollback reward,0.142881
+37,w/o rollback reward,0.03125
+38,w/o rollback reward,0.215941
+39,w/o rollback reward,0.15326
+40,w/o rollback reward,0.013157
+41,w/o rollback reward,0.109375
+42,w/o rollback reward,0.051748
+43,w/o rollback reward,0.044454
+44,w/o rollback reward,0.046164
+45,w/o rollback reward,0.10654
+46,w/o rollback reward,0.111826
+47,w/o rollback reward,0.125505
+48,w/o rollback reward,0.111059
+49,w/o rollback reward,0.046875
+50,w/o rollback reward,0.140625
+51,w/o rollback reward,0.060868
+52,w/o rollback reward,0.064217
+53,w/o rollback reward,0.046875
+54,w/o rollback reward,0.126959
+55,w/o rollback reward,0.125
+56,w/o rollback reward,0.0625
+57,w/o rollback reward,0.064453
+58,w/o rollback reward,0.12564
+59,w/o rollback reward,0.065511
+60,w/o rollback reward,0.125516
+61,w/o rollback reward,0.09375
+62,w/o rollback reward,0.075646
+63,w/o rollback reward,0.078125
+64,w/o rollback reward,0.078125
+65,w/o rollback reward,0.140949
+66,w/o rollback reward,0.07783
+67,w/o rollback reward,0.125751
+68,w/o rollback reward,0.121999
+69,w/o rollback reward,0.137996
+70,w/o rollback reward,0.124799
+71,w/o rollback reward,0.138471
+72,w/o rollback reward,0.046459
+73,w/o rollback reward,0.205612
+74,w/o rollback reward,0.03136
+75,w/o rollback reward,0.030984
+76,w/o rollback reward,0.031487
+77,w/o rollback reward,0.188099
+78,w/o rollback reward,0.059873
+79,w/o rollback reward,0.173941
+80,w/o rollback reward,0.013214
+81,w/o rollback reward,0.031728
+82,w/o rollback reward,0.296875
+83,w/o rollback reward,0.015342
+84,w/o rollback reward,0.262705
+85,w/o rollback reward,0.015625
+86,w/o rollback reward,0.206183
+87,w/o rollback reward,0.015625
+88,w/o rollback reward,0.046572
+89,w/o rollback reward,0.35891
+90,w/o rollback reward,0.046875
+91,w/o rollback reward,0.035124
+92,w/o rollback reward,0.012487
+93,w/o rollback reward,0.012822
+94,w/o rollback reward,0.01272
+95,w/o rollback reward,0
+96,w/o rollback reward,0.171875
+97,w/o rollback reward,0.203125
+98,w/o rollback reward,0.078607
+99,w/o rollback reward,0.094461
+100,w/o rollback reward,0.171315
+101,w/o rollback reward,0.141331
+102,w/o rollback reward,0.202581
+103,w/o rollback reward,0.140625
+104,w/o rollback reward,0.109292
+105,w/o rollback reward,0.221731
+106,w/o rollback reward,0.044939
+107,w/o rollback reward,0.0625
+108,w/o rollback reward,0.188154
+109,w/o rollback reward,0.080012
+110,w/o rollback reward,0.220251
+111,w/o rollback reward,0.173672
+112,w/o rollback reward,0.076221
+113,w/o rollback reward,0.280663
+114,w/o rollback reward,0.078798
+115,w/o rollback reward,0.21875
+116,w/o rollback reward,0.157859
+117,w/o rollback reward,0.235004
+118,w/o rollback reward,0.015875
+119,w/o rollback reward,0.034614
+120,w/o rollback reward,0.031014
+121,w/o rollback reward,0.220633
+122,w/o rollback reward,0.015625
+123,w/o rollback reward,0.3125
+124,w/o rollback reward,0.015625
+125,w/o rollback reward,0.203314
+126,w/o rollback reward,0.015896
+127,w/o rollback reward,0.403511
+128,w/o rollback reward,0.265379
+129,w/o rollback reward,0.014817
+130,w/o rollback reward,0.015625
+131,w/o rollback reward,0.234375
+132,w/o rollback reward,0.203125
+133,w/o rollback reward,0.25
+134,w/o rollback reward,0.063803
+135,w/o rollback reward,0.216701
+136,w/o rollback reward,0.029297
+137,w/o rollback reward,0.25
+138,w/o rollback reward,0.06509
+139,w/o rollback reward,0.093365
+140,w/o rollback reward,0.063377
+141,w/o rollback reward,0.21875
+142,w/o rollback reward,0.165641
+143,w/o rollback reward,0.093685
+144,w/o rollback reward,0.096463
+145,w/o rollback reward,0.0625
+146,w/o rollback reward,0.09696
+147,w/o rollback reward,0.172337
+148,w/o rollback reward,0.060198
+149,w/o rollback reward,0.060327
+150,w/o rollback reward,0.171237
+151,w/o rollback reward,0.014001
+152,w/o rollback reward,0.046096
+153,w/o rollback reward,0.080673
+154,w/o rollback reward,0.297552
+155,w/o rollback reward,0.03125
+156,w/o rollback reward,0.12222
+157,w/o rollback reward,0.124636
+158,w/o rollback reward,0.143138
+159,w/o rollback reward,0.171647
+160,w/o rollback reward,0.140759
+161,w/o rollback reward,0.060161
+162,w/o rollback reward,0.15625
+163,w/o rollback reward,0.078125
+164,w/o rollback reward,0.125
+165,w/o rollback reward,0.124317
+166,w/o rollback reward,0.108666
+167,w/o rollback reward,0.061863
+168,w/o rollback reward,0.046875
+169,w/o rollback reward,0.047775
+170,w/o rollback reward,0.02751
+171,w/o rollback reward,0.124844
+172,w/o rollback reward,0.03125
+173,w/o rollback reward,0.125265
+174,w/o rollback reward,0.031044
+175,w/o rollback reward,0.15311
+176,w/o rollback reward,0.092955
+177,w/o rollback reward,0.031195
+178,w/o rollback reward,0.09375
+179,w/o rollback reward,0.093533
+180,w/o rollback reward,0.020723
+181,w/o rollback reward,0.027477
+182,w/o rollback reward,0.015625
+183,w/o rollback reward,0.01589
+184,w/o rollback reward,0.102371
+185,w/o rollback reward,0.077859
+186,w/o rollback reward,0.011428
+187,w/o rollback reward,0
+188,w/o rollback reward,0
+189,w/o rollback reward,0.000226
+190,w/o rollback reward,0.022705
+191,w/o rollback reward,0.016734
+192,w/o rollback reward,0.058964
+193,w/o rollback reward,0.03207
+194,w/o rollback reward,0.031162
+195,w/o rollback reward,0.078125
+196,w/o rollback reward,0.152089
+197,w/o rollback reward,0.062691
+198,w/o rollback reward,0.04851
+199,w/o rollback reward,0.034307
+200,w/o rollback reward,0.042929
+201,w/o rollback reward,0.014488
+202,w/o rollback reward,0.019317
+203,w/o rollback reward,0.097656
+204,w/o rollback reward,0.015625
+205,w/o rollback reward,0.0625
+206,w/o rollback reward,0.082215
+207,w/o rollback reward,0.011761
+208,w/o rollback reward,0.015625
+209,w/o rollback reward,0.09375
+210,w/o rollback reward,0.015058
+211,w/o rollback reward,0.026861
+212,w/o rollback reward,0.074174
+213,w/o rollback reward,0.128333
+214,w/o rollback reward,0.016155
+215,w/o rollback reward,0.016474
+216,w/o rollback reward,0.046875
+217,w/o rollback reward,0.097071
+218,w/o rollback reward,0.046875
+219,w/o rollback reward,0.079133
+220,w/o rollback reward,0.066099
+221,w/o rollback reward,0.093498
+222,w/o rollback reward,0.063745
+223,w/o rollback reward,0.097721
+224,w/o rollback reward,0.031648
+225,w/o rollback reward,0.03125
+226,w/o rollback reward,0.016033
+227,w/o rollback reward,0.140736
+228,w/o rollback reward,0.015625
+229,w/o rollback reward,0.0625
+230,w/o rollback reward,0.015282
+231,w/o rollback reward,0.078125
+232,w/o rollback reward,0.077706
+233,w/o rollback reward,0.105756
+234,w/o rollback reward,0.092395
+235,w/o rollback reward,0
+236,w/o rollback reward,0.128044
+237,w/o rollback reward,0.159251
+238,w/o rollback reward,0.137559
+239,w/o rollback reward,0.170555
+240,w/o rollback reward,0.19195
+241,w/o rollback reward,0.04791
+242,w/o rollback reward,0.296875
+243,w/o rollback reward,0.029756
+244,w/o rollback reward,0.046875
+245,w/o rollback reward,0.220233
+246,w/o rollback reward,0.188939
+247,w/o rollback reward,0.028818
+248,w/o rollback reward,0.33123
+249,w/o rollback reward,0.012946
+250,w/o rollback reward,0.032784
+251,w/o rollback reward,0.046875
+252,w/o rollback reward,0.236954
+253,w/o rollback reward,0.015625
+254,w/o rollback reward,0.217221
+255,w/o rollback reward,0.125
+0,w/o MERGE/PRUNE,0.046875
+1,w/o MERGE/PRUNE,0
+2,w/o MERGE/PRUNE,0.046875
+3,w/o MERGE/PRUNE,0.3125
+4,w/o MERGE/PRUNE,0.046875
+5,w/o MERGE/PRUNE,0.34375
+6,w/o MERGE/PRUNE,0.3125
+7,w/o MERGE/PRUNE,0.03125
+8,w/o MERGE/PRUNE,0
+9,w/o MERGE/PRUNE,0.1875
+10,w/o MERGE/PRUNE,0.046875
+11,w/o MERGE/PRUNE,0.046875
+12,w/o MERGE/PRUNE,0.203125
+13,w/o MERGE/PRUNE,0.171875
+14,w/o MERGE/PRUNE,0.015625
+15,w/o MERGE/PRUNE,0.046875
+16,w/o MERGE/PRUNE,0.109375
+17,w/o MERGE/PRUNE,0.015625
+18,w/o MERGE/PRUNE,0.0625
+19,w/o MERGE/PRUNE,0.015625
+20,w/o MERGE/PRUNE,0.15625
+21,w/o MERGE/PRUNE,0.046875
+22,w/o MERGE/PRUNE,0.15625
+23,w/o MERGE/PRUNE,0
+24,w/o MERGE/PRUNE,0.015625
+25,w/o MERGE/PRUNE,0.1875
+26,w/o MERGE/PRUNE,0.03125
+27,w/o MERGE/PRUNE,0.03125
+28,w/o MERGE/PRUNE,0.25
+29,w/o MERGE/PRUNE,0.0625
+30,w/o MERGE/PRUNE,0.171875
+31,w/o MERGE/PRUNE,0.3125
+32,w/o MERGE/PRUNE,0.09375
+33,w/o MERGE/PRUNE,0.203125
+34,w/o MERGE/PRUNE,0.078125
+35,w/o MERGE/PRUNE,0.25
+36,w/o MERGE/PRUNE,0.25
+37,w/o MERGE/PRUNE,0.234375
+38,w/o MERGE/PRUNE,0.046875
+39,w/o MERGE/PRUNE,0.015625
+40,w/o MERGE/PRUNE,0.171875
+41,w/o MERGE/PRUNE,0.203125
+42,w/o MERGE/PRUNE,0.046875
+43,w/o MERGE/PRUNE,0.03125
+44,w/o MERGE/PRUNE,0.1875
+45,w/o MERGE/PRUNE,0.1875
+46,w/o MERGE/PRUNE,0.015625
+47,w/o MERGE/PRUNE,0.0625
+48,w/o MERGE/PRUNE,0.171875
+49,w/o MERGE/PRUNE,0.171875
+50,w/o MERGE/PRUNE,0.125
+51,w/o MERGE/PRUNE,0.15625
+52,w/o MERGE/PRUNE,0.140625
+53,w/o MERGE/PRUNE,0.15625
+54,w/o MERGE/PRUNE,0.078125
+55,w/o MERGE/PRUNE,0.09375
+56,w/o MERGE/PRUNE,0.046875
+57,w/o MERGE/PRUNE,0.078125
+58,w/o MERGE/PRUNE,0.0625
+59,w/o MERGE/PRUNE,0.1875
+60,w/o MERGE/PRUNE,0.1875
+61,w/o MERGE/PRUNE,0.046875
+62,w/o MERGE/PRUNE,0.125
+63,w/o MERGE/PRUNE,0.078125
+64,w/o MERGE/PRUNE,0.09375
+65,w/o MERGE/PRUNE,0.140625
+66,w/o MERGE/PRUNE,0.171875
+67,w/o MERGE/PRUNE,0.078125
+68,w/o MERGE/PRUNE,0.15625
+69,w/o MERGE/PRUNE,0.21875
+70,w/o MERGE/PRUNE,0.015625
+71,w/o MERGE/PRUNE,0.046875
+72,w/o MERGE/PRUNE,0.28125
+73,w/o MERGE/PRUNE,0.015625
+74,w/o MERGE/PRUNE,0
+75,w/o MERGE/PRUNE,0.046875
+76,w/o MERGE/PRUNE,0.265625
+77,w/o MERGE/PRUNE,0.015625
+78,w/o MERGE/PRUNE,0.296875
+79,w/o MERGE/PRUNE,0.171875
+80,w/o MERGE/PRUNE,0.0625
+81,w/o MERGE/PRUNE,0.109375
+82,w/o MERGE/PRUNE,0.0625
+83,w/o MERGE/PRUNE,0.046875
+84,w/o MERGE/PRUNE,0.03125
+85,w/o MERGE/PRUNE,0.203125
+86,w/o MERGE/PRUNE,0.078125
+87,w/o MERGE/PRUNE,0.28125
+88,w/o MERGE/PRUNE,0.046875
+89,w/o MERGE/PRUNE,0.046875
+90,w/o MERGE/PRUNE,0.03125
+91,w/o MERGE/PRUNE,0.109375
+92,w/o MERGE/PRUNE,0.328125
+93,w/o MERGE/PRUNE,0.234375
+94,w/o MERGE/PRUNE,0.03125
+95,w/o MERGE/PRUNE,0.34375
+96,w/o MERGE/PRUNE,0.265625
+97,w/o MERGE/PRUNE,0.015625
+98,w/o MERGE/PRUNE,0.328125
+99,w/o MERGE/PRUNE,0.046875
+100,w/o MERGE/PRUNE,0.078125
+101,w/o MERGE/PRUNE,0.0625
+102,w/o MERGE/PRUNE,0.03125
+103,w/o MERGE/PRUNE,0.03125
+104,w/o MERGE/PRUNE,0.078125
+105,w/o MERGE/PRUNE,0.03125
+106,w/o MERGE/PRUNE,0.28125
+107,w/o MERGE/PRUNE,0.25
+108,w/o MERGE/PRUNE,0.078125
+109,w/o MERGE/PRUNE,0.234375
+110,w/o MERGE/PRUNE,0.125
+111,w/o MERGE/PRUNE,0.046875
+112,w/o MERGE/PRUNE,0.265625
+113,w/o MERGE/PRUNE,0.015625
+114,w/o MERGE/PRUNE,0.25
+115,w/o MERGE/PRUNE,0.203125
+116,w/o MERGE/PRUNE,0.234375
+117,w/o MERGE/PRUNE,0.234375
+118,w/o MERGE/PRUNE,0.0625
+119,w/o MERGE/PRUNE,0.09375
+120,w/o MERGE/PRUNE,0.171875
+121,w/o MERGE/PRUNE,0.1875
+122,w/o MERGE/PRUNE,0.1875
+123,w/o MERGE/PRUNE,0.0625
+124,w/o MERGE/PRUNE,0.03125
+125,w/o MERGE/PRUNE,0.25
+126,w/o MERGE/PRUNE,0.203125
+127,w/o MERGE/PRUNE,0.234375
+128,w/o MERGE/PRUNE,0.015625
+129,w/o MERGE/PRUNE,0.015625
+130,w/o MERGE/PRUNE,0
+131,w/o MERGE/PRUNE,0.015625
+132,w/o MERGE/PRUNE,0.078125
+133,w/o MERGE/PRUNE,0.046875
+134,w/o MERGE/PRUNE,0.046875
+135,w/o MERGE/PRUNE,0.015625
+136,w/o MERGE/PRUNE,0.25
+137,w/o MERGE/PRUNE,0.03125
+138,w/o MERGE/PRUNE,0.046875
+139,w/o MERGE/PRUNE,0.046875
+140,w/o MERGE/PRUNE,0.28125
+141,w/o MERGE/PRUNE,0.1875
+142,w/o MERGE/PRUNE,0.03125
+143,w/o MERGE/PRUNE,0.25
+144,w/o MERGE/PRUNE,0.28125
+145,w/o MERGE/PRUNE,0.046875
+146,w/o MERGE/PRUNE,0.046875
+147,w/o MERGE/PRUNE,0.140625
+148,w/o MERGE/PRUNE,0.234375
+149,w/o MERGE/PRUNE,0.015625
+150,w/o MERGE/PRUNE,0
+151,w/o MERGE/PRUNE,0.140625
+152,w/o MERGE/PRUNE,0.15625
+153,w/o MERGE/PRUNE,0.015625
+154,w/o MERGE/PRUNE,0.15625
+155,w/o MERGE/PRUNE,0.015625
+156,w/o MERGE/PRUNE,0.140625
+157,w/o MERGE/PRUNE,0.171875
+158,w/o MERGE/PRUNE,0.1875
+159,w/o MERGE/PRUNE,0.0625
+160,w/o MERGE/PRUNE,0.015625
+161,w/o MERGE/PRUNE,0.203125
+162,w/o MERGE/PRUNE,0.109375
+163,w/o MERGE/PRUNE,0.078125
+164,w/o MERGE/PRUNE,0.015625
+165,w/o MERGE/PRUNE,0.1875
+166,w/o MERGE/PRUNE,0.03125
+167,w/o MERGE/PRUNE,0.015625
+168,w/o MERGE/PRUNE,0.140625
+169,w/o MERGE/PRUNE,0.171875
+170,w/o MERGE/PRUNE,0.1875
+171,w/o MERGE/PRUNE,0.15625
+172,w/o MERGE/PRUNE,0.046875
+173,w/o MERGE/PRUNE,0.0625
+174,w/o MERGE/PRUNE,0.015625
+175,w/o MERGE/PRUNE,0.109375
+176,w/o MERGE/PRUNE,0.15625
+177,w/o MERGE/PRUNE,0.015625
+178,w/o MERGE/PRUNE,0.140625
+179,w/o MERGE/PRUNE,0.140625
+180,w/o MERGE/PRUNE,0.015625
+181,w/o MERGE/PRUNE,0.015625
+182,w/o MERGE/PRUNE,0.03125
+183,w/o MERGE/PRUNE,0
+184,w/o MERGE/PRUNE,0
+185,w/o MERGE/PRUNE,0.1875
+186,w/o MERGE/PRUNE,0.171875
+187,w/o MERGE/PRUNE,0.171875
+188,w/o MERGE/PRUNE,0.125
+189,w/o MERGE/PRUNE,0.171875
+190,w/o MERGE/PRUNE,0.046875
+191,w/o MERGE/PRUNE,0.015625
+192,w/o MERGE/PRUNE,0.171875
+193,w/o MERGE/PRUNE,0.015625
+194,w/o MERGE/PRUNE,0.15625
+195,w/o MERGE/PRUNE,0.015625
+196,w/o MERGE/PRUNE,0.046875
+197,w/o MERGE/PRUNE,0.140625
+198,w/o MERGE/PRUNE,0.140625
+199,w/o MERGE/PRUNE,0.15625
+200,w/o MERGE/PRUNE,0.1875
+201,w/o MERGE/PRUNE,0.03125
+202,w/o MERGE/PRUNE,0.171875
+203,w/o MERGE/PRUNE,0.171875
+204,w/o MERGE/PRUNE,0.109375
+205,w/o MERGE/PRUNE,0.15625
+206,w/o MERGE/PRUNE,0.015625
+207,w/o MERGE/PRUNE,0.125
+208,w/o MERGE/PRUNE,0.046875
+209,w/o MERGE/PRUNE,0.15625
+210,w/o MERGE/PRUNE,0.015625
+211,w/o MERGE/PRUNE,0.265625
+212,w/o MERGE/PRUNE,0.171875
+213,w/o MERGE/PRUNE,0.03125
+214,w/o MERGE/PRUNE,0.015625
+215,w/o MERGE/PRUNE,0.171875
+216,w/o MERGE/PRUNE,0
+217,w/o MERGE/PRUNE,0.140625
+218,w/o MERGE/PRUNE,0.015625
+219,w/o MERGE/PRUNE,0.171875
+220,w/o MERGE/PRUNE,0.140625
+221,w/o MERGE/PRUNE,0.15625
+222,w/o MERGE/PRUNE,0.015625
+223,w/o MERGE/PRUNE,0.15625
+224,w/o MERGE/PRUNE,0.265625
+225,w/o MERGE/PRUNE,0.015625
+226,w/o MERGE/PRUNE,0.140625
+227,w/o MERGE/PRUNE,0.125
+228,w/o MERGE/PRUNE,0.03125
+229,w/o MERGE/PRUNE,0.140625
+230,w/o MERGE/PRUNE,0.015625
+231,w/o MERGE/PRUNE,0
+232,w/o MERGE/PRUNE,0.015625
+233,w/o MERGE/PRUNE,0.015625
+234,w/o MERGE/PRUNE,0.140625
+235,w/o MERGE/PRUNE,0.015625
+236,w/o MERGE/PRUNE,0.140625
+237,w/o MERGE/PRUNE,0.328125
+238,w/o MERGE/PRUNE,0.359375
+239,w/o MERGE/PRUNE,0.03125
+240,w/o MERGE/PRUNE,0.15625
+241,w/o MERGE/PRUNE,0.140625
+242,w/o MERGE/PRUNE,0.15625
+243,w/o MERGE/PRUNE,0.046875
+244,w/o MERGE/PRUNE,0.15625
+245,w/o MERGE/PRUNE,0.359375
+246,w/o MERGE/PRUNE,0.1875
+247,w/o MERGE/PRUNE,0.09375
+248,w/o MERGE/PRUNE,0.078125
+249,w/o MERGE/PRUNE,0.125
+250,w/o MERGE/PRUNE,0.21875
+251,w/o MERGE/PRUNE,0.046875
+252,w/o MERGE/PRUNE,0.265625
+253,w/o MERGE/PRUNE,0.03125
+254,w/o MERGE/PRUNE,0.03125
+255,w/o MERGE/PRUNE,0.140625
+0,w/o NOOP,0.234375
+1,w/o NOOP,0.296875
+2,w/o NOOP,0.015625
+3,w/o NOOP,0.015625
+4,w/o NOOP,0.046875
+5,w/o NOOP,0.21875
+6,w/o NOOP,0.046875
+7,w/o NOOP,0.03125
+8,w/o NOOP,0
+9,w/o NOOP,0.015625
+10,w/o NOOP,0.078125
+11,w/o NOOP,0.3125
+12,w/o NOOP,0.21875
+13,w/o NOOP,0.015625
+14,w/o NOOP,0.046875
+15,w/o NOOP,0.03125
+16,w/o NOOP,0.1875
+17,w/o NOOP,0.09375
+18,w/o NOOP,0.046875
+19,w/o NOOP,0.234375
+20,w/o NOOP,0.015625
+21,w/o NOOP,0.21875
+22,w/o NOOP,0.28125
+23,w/o NOOP,0.203125
+24,w/o NOOP,0.21875
+25,w/o NOOP,0.09375
+26,w/o NOOP,0.125
+27,w/o NOOP,0.03125
+28,w/o NOOP,0.15625
+29,w/o NOOP,0.03125
+30,w/o NOOP,0.203125
+31,w/o NOOP,0.078125
+32,w/o NOOP,0.0625
+33,w/o NOOP,0.109375
+34,w/o NOOP,0.046875
+35,w/o NOOP,0.09375
+36,w/o NOOP,0.140625
+37,w/o NOOP,0.0625
+38,w/o NOOP,0.03125
+39,w/o NOOP,0.171875
+40,w/o NOOP,0.140625
+41,w/o NOOP,0
+42,w/o NOOP,0.03125
+43,w/o NOOP,0.046875
+44,w/o NOOP,0
+45,w/o NOOP,0.046875
+46,w/o NOOP,0.03125
+47,w/o NOOP,0.125
+48,w/o NOOP,0.109375
+49,w/o NOOP,0.125
+50,w/o NOOP,0.015625
+51,w/o NOOP,0.25
+52,w/o NOOP,0
+53,w/o NOOP,0.015625
+54,w/o NOOP,0.1875
+55,w/o NOOP,0.046875
+56,w/o NOOP,0.1875
+57,w/o NOOP,0.09375
+58,w/o NOOP,0.15625
+59,w/o NOOP,0.0625
+60,w/o NOOP,0.078125
+61,w/o NOOP,0.1875
+62,w/o NOOP,0.0625
+63,w/o NOOP,0.03125
+64,w/o NOOP,0.109375
+65,w/o NOOP,0.3125
+66,w/o NOOP,0.078125
+67,w/o NOOP,0.125
+68,w/o NOOP,0.21875
+69,w/o NOOP,0.046875
+70,w/o NOOP,0
+71,w/o NOOP,0.109375
+72,w/o NOOP,0.25
+73,w/o NOOP,0.25
+74,w/o NOOP,0.265625
+75,w/o NOOP,0.015625
+76,w/o NOOP,0.140625
+77,w/o NOOP,0.140625
+78,w/o NOOP,0.015625
+79,w/o NOOP,0.09375
+80,w/o NOOP,0.1875
+81,w/o NOOP,0.015625
+82,w/o NOOP,0.078125
+83,w/o NOOP,0.203125
+84,w/o NOOP,0
+85,w/o NOOP,0.28125
+86,w/o NOOP,0.015625
+87,w/o NOOP,0.21875
+88,w/o NOOP,0.21875
+89,w/o NOOP,0.046875
+90,w/o NOOP,0.28125
+91,w/o NOOP,0.25
+92,w/o NOOP,0.078125
+93,w/o NOOP,0.265625
+94,w/o NOOP,0.03125
+95,w/o NOOP,0.203125
+96,w/o NOOP,0.03125
+97,w/o NOOP,0.03125
+98,w/o NOOP,0.015625
+99,w/o NOOP,0.1875
+100,w/o NOOP,0.015625
+101,w/o NOOP,0.3125
+102,w/o NOOP,0.28125
+103,w/o NOOP,0.109375
+104,w/o NOOP,0.265625
+105,w/o NOOP,0.0625
+106,w/o NOOP,0.046875
+107,w/o NOOP,0.28125
+108,w/o NOOP,0.234375
+109,w/o NOOP,0.09375
+110,w/o NOOP,0.078125
+111,w/o NOOP,0.28125
+112,w/o NOOP,0.234375
+113,w/o NOOP,0.125
+114,w/o NOOP,0.109375
+115,w/o NOOP,0.125
+116,w/o NOOP,0.21875
+117,w/o NOOP,0.3125
+118,w/o NOOP,0.21875
+119,w/o NOOP,0.09375
+120,w/o NOOP,0.0625
+121,w/o NOOP,0.046875
+122,w/o NOOP,0.0625
+123,w/o NOOP,0.265625
+124,w/o NOOP,0.015625
+125,w/o NOOP,0.296875
+126,w/o NOOP,0
+127,w/o NOOP,0
+128,w/o NOOP,0.3125
+129,w/o NOOP,0.015625
+130,w/o NOOP,0.03125
+131,w/o NOOP,0.078125
+132,w/o NOOP,0.0625
+133,w/o NOOP,0.28125
+134,w/o NOOP,0.25
+135,w/o NOOP,0.203125
+136,w/o NOOP,0.21875
+137,w/o NOOP,0.03125
+138,w/o NOOP,0
+139,w/o NOOP,0.0625
+140,w/o NOOP,0.140625
+141,w/o NOOP,0.0625
+142,w/o NOOP,0.265625
+143,w/o NOOP,0.015625
+144,w/o NOOP,0.203125
+145,w/o NOOP,0.140625
+146,w/o NOOP,0.171875
+147,w/o NOOP,0.015625
+148,w/o NOOP,0.265625
+149,w/o NOOP,0.046875
+150,w/o NOOP,0.203125
+151,w/o NOOP,0.28125
+152,w/o NOOP,0.0625
+153,w/o NOOP,0.03125
+154,w/o NOOP,0.171875
+155,w/o NOOP,0.015625
+156,w/o NOOP,0.109375
+157,w/o NOOP,0.296875
+158,w/o NOOP,0.03125
+159,w/o NOOP,0.09375
+160,w/o NOOP,0.15625
+161,w/o NOOP,0.078125
+162,w/o NOOP,0.109375
+163,w/o NOOP,0.109375
+164,w/o NOOP,0.09375
+165,w/o NOOP,0.125
+166,w/o NOOP,0.109375
+167,w/o NOOP,0.109375
+168,w/o NOOP,0.203125
+169,w/o NOOP,0.078125
+170,w/o NOOP,0.09375
+171,w/o NOOP,0.0625
+172,w/o NOOP,0.078125
+173,w/o NOOP,0.109375
+174,w/o NOOP,0.015625
+175,w/o NOOP,0.046875
+176,w/o NOOP,0.046875
+177,w/o NOOP,0.046875
+178,w/o NOOP,0.03125
+179,w/o NOOP,0.09375
+180,w/o NOOP,0.078125
+181,w/o NOOP,0.234375
+182,w/o NOOP,0.21875
+183,w/o NOOP,0.109375
+184,w/o NOOP,0.109375
+185,w/o NOOP,0.09375
+186,w/o NOOP,0.140625
+187,w/o NOOP,0.046875
+188,w/o NOOP,0.109375
+189,w/o NOOP,0.078125
+190,w/o NOOP,0.171875
+191,w/o NOOP,0.15625
+192,w/o NOOP,0.046875
+193,w/o NOOP,0.078125
+194,w/o NOOP,0.0625
+195,w/o NOOP,0.140625
+196,w/o NOOP,0.046875
+197,w/o NOOP,0.265625
+198,w/o NOOP,0.09375
+199,w/o NOOP,0.140625
+200,w/o NOOP,0.1875
+201,w/o NOOP,0.140625
+202,w/o NOOP,0.125
+203,w/o NOOP,0.109375
+204,w/o NOOP,0.125
+205,w/o NOOP,0.171875
+206,w/o NOOP,0.078125
+207,w/o NOOP,0.0625
+208,w/o NOOP,0.15625
+209,w/o NOOP,0.125
+210,w/o NOOP,0.140625
+211,w/o NOOP,0.140625
+212,w/o NOOP,0.234375
+213,w/o NOOP,0.328125
+214,w/o NOOP,0.125
+215,w/o NOOP,0.25
+216,w/o NOOP,0.109375
+217,w/o NOOP,0.09375
+218,w/o NOOP,0.15625
+219,w/o NOOP,0.265625
+220,w/o NOOP,0.234375
+221,w/o NOOP,0.234375
+222,w/o NOOP,0.140625
+223,w/o NOOP,0.203125
+224,w/o NOOP,0.203125
+225,w/o NOOP,0.265625
+226,w/o NOOP,0.234375
+227,w/o NOOP,0.109375
+228,w/o NOOP,0.21875
+229,w/o NOOP,0.171875
+230,w/o NOOP,0.203125
+231,w/o NOOP,0.078125
+232,w/o NOOP,0.046875
+233,w/o NOOP,0.203125
+234,w/o NOOP,0.015625
+235,w/o NOOP,0.21875
+236,w/o NOOP,0.03125
+237,w/o NOOP,0.203125
+238,w/o NOOP,0.171875
+239,w/o NOOP,0.015625
+240,w/o NOOP,0.171875
+241,w/o NOOP,0.015625
+242,w/o NOOP,0.265625
+243,w/o NOOP,0.265625
+244,w/o NOOP,0.21875
+245,w/o NOOP,0.234375
+246,w/o NOOP,0.03125
+247,w/o NOOP,0.03125
+248,w/o NOOP,0.3125
+249,w/o NOOP,0.0625
+250,w/o NOOP,0.21875
+251,w/o NOOP,0.03125
+252,w/o NOOP,0.03125
+253,w/o NOOP,0.234375
+254,w/o NOOP,0.234375
+255,w/o NOOP,0.171875

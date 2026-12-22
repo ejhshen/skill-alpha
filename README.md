@@ -5,7 +5,7 @@
 
 <p>
   <a href="https://arxiv.org/abs/2608.01678"><img src="https://img.shields.io/badge/arXiv-2608.01678-b31b1b.svg" alt="arXiv"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Hugging_Face-Coming_Soon-ffd21e.svg" alt="Hugging Face"></a>
+  <a href="https://huggingface.co/papers/2608.01678"><img src="https://img.shields.io/badge/Hugging_Face-2608.01678-ffd21e.svg" alt="Hugging Face"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
 </p>
 
@@ -50,6 +50,7 @@ and evaluates them on held-out tasks from the same benchmark domain.
 
 ## News
 
+- **2026-09-11**: We update the paper with more experiments and analysis.
 - **2026-08-03**: Paper released on arXiv.
 
 ## Data Preparation
